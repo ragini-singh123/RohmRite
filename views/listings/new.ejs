@@ -1,0 +1,60 @@
+<%- layout("layouts/boilerplate.ejs") %>
+
+    <div class="row offset-2 mt-4 mb-5">
+        <div class="col-7">
+    <form method="post" action="/listings" novalidate class="needs-validation" enctype="multipart/form-data">
+        <div class="mb-3">
+            <label for="title" class="form-label">Title:</label>
+        <input class="form-control" name="listing[title]"  type="text" required></input>
+        </div>
+        
+        <div class="mb-3">
+            <label class="form-label" for="description" class="form-label">Description:</label>
+            <textarea class="form-control" name="listing[description]"  type="text" required></textarea>
+        </div>
+        
+        <div class="mb-3">
+            <label class="form-label" for="image" class="form-label"> Upload Listing Image</label>
+            <input class="form-control" name="listing[image]"  type="file" required></input>
+        </div>
+        
+        
+        <div class="row">
+            <div class="mb-3 col-md-8">
+             <label class="form-label" for="location" class="form-label">Location:</label>
+             <input class="form-control"  name="listing[location]"  type="text" required></input>
+        </div>
+        <div class="mb-3 col-4">
+            <label class="form-label" for="country" class="form-label">Country:</label>
+            <input class="form-control" name="listing[country]"  type="text" required></input>
+        </div>
+    </div>
+    <div class=" col-4 mb-3">
+            <label class="form-label" for="price" class="form-label">Price:</label>
+            <input class="form-control"  name="listing[price]"   required></input>
+        
+        </div>
+    <div class="mb-3 col-4">
+  <label class="form-label">Category:</label>
+  <select class="form-control" name="listing[category]" required>
+    <option value="">Select Category</option>
+    <option value="trending">Trending</option>
+    <option value="room">Room</option>
+    <option value="city">Iconic City</option>
+    <option value="mountain">Mountains</option>
+    <option value="castle">Castles</option>
+    <option value="pool">Amazing Pools</option>
+    <option value="camping">Camping</option>
+    <option value="farm">Farm</option>
+    <option value="arctic">Arctic</option>
+    <option value="dome">Dome</option>
+    <option value="boats">Boats</option>
+    
+  </select>
+</div>
+        <button class="btn btn-dark add-btn" >Create</button>
+    </form>
+    </div>
+    </div>
+    <script src="/js/script.js"></script>
+

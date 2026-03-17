@@ -1,0 +1,7 @@
+<% layout("layouts/boilerplate.ejs") %>
+
+<% if (error) { %>
+  <div class="alert alert-danger col-6 offset-3" role="alert">
+    <%= error.message || error %>
+  </div>
+<% } %>

@@ -1,0 +1,23 @@
+<%- layout("layouts/boilerplate.ejs") %>
+
+<div class="row mt-3">
+    <div class="col-6 offset-3">
+        <h3>SignUp on RohmRite❤️</h3>
+        <form action="/signup" method="post" class="needs-validation" novalidate>
+            <div class="mb-3">
+            <label for="username" class="form-label">Username:</label>
+            <input class="form-control" name="username" id="username" type="text" required></input>
+
+            <div class="valid-feedback">Looks good!</div>
+
+            <label for="email" class="form-label">Email:</label>
+            <input class="form-control" name="email" id="email" type="email" required></input>
+
+            <label for="password" class="form-label">Password:</label>
+            <input class="form-control" name="password" id="password" type="password" required></input>
+
+            <button class="btn btn-success mt-3">SignUp</button>  
+            </div>
+        </form>
+    </div>
+</div>
